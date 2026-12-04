@@ -17,6 +17,11 @@ updates:
       # (microsoft/playwright#43967, #44135; fixed in Firefox r1575, not in a 1.65 release). Remove with the 1.66 move (D147, FU-0152).
       - dependency-name: "@playwright/test"
         versions: ["1.65.x"]
+      # @mysten/sui 3 and wallet-standard 0.22 (which needs it) are adopted by a fleet-wide move with the Seal, Walrus and wallet packages, not by a bot (FU-0229).
+      - dependency-name: "@mysten/sui"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@mysten/wallet-standard"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
       # Minor and patch updates arrive as one pull request, merged once CI passes (D41).
       npm-minor-patch:
