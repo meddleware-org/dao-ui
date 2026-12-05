@@ -2,7 +2,7 @@
 // The standalone DAO page: the shared page shell (header with the network and the colour-mode control, footer with the documentation links) around the console view.
 // The console itself is DaoView.vue (also exported from src/index.ts for the dashboard to embed). Related: src/main.ts mounts this component.
 // The shared page shell: header, footer, colour-mode control and the copyright line.
-import { AppHeader, AppFooter, ColorModeControl, CopyrightLine, useColorMode } from '@meddleware/ui'
+import { AppHeader, AppFooter, ColorModeControl, CopyrightLine, TradingDisclosure, useColorMode } from '@meddleware/ui'
 // The active network, shown in the header.
 import { network } from './config.js'
 // The console itself.
@@ -41,7 +41,9 @@ const DEV_URL  = import.meta.env.VITE_DEV_URL  || 'https://meddleware.dev/sui/ac
       <!-- The copyright line. -->
       <template #start>
         <!-- The Kopimi notice, the organisation and the rights statement. -->
-        <CopyrightLine symbol-variant="kopimi" organisation-name="Meddleware" rights-statement="jam" />
+        <CopyrightLine symbol-variant="kopimi" rights-statement="jam" />
+        <!-- Who runs the site, as company law asks: Meddleware Ltd's registered particulars and a contact address (design-tokens notice.json). -->
+        <TradingDisclosure />
       </template>
     </AppFooter>
   </div>
