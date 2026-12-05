@@ -6,4 +6,6 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Playwright's run record and artefacts, if a browser run is ever made here.
 test-results/
