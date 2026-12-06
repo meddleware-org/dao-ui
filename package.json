@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@meddleware/eslint-config": "^0.0.5",
-    "@meddleware/frontend-config": "^0.0.17",
+    "@meddleware/frontend-config": "^0.0.19",
     "@meddleware/wallet-adapter": "^0.0.26",
     "@types/node": "~26.6.5",
     "@vitejs/plugin-vue": "^6.0.9",
