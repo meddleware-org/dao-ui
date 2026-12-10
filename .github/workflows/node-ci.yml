@@ -40,7 +40,7 @@ jobs:
 
       # The npm advisory check, against the repository's allow-list (.github/audit-allowlist.json); it complements the Trivy scan below.
       - name: Audit dependencies
-        run: node .github/audit-gate.mjs
+        run: npx --no-install mw-audit-gate
 
       # vue-tsc over the sources.
       - name: Type-check

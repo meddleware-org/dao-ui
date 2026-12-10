@@ -310,7 +310,7 @@ Close this finding when the first cluster check of a re-enabled `dao-ui` passes 
 
 ### F18 — Self-hosted registry mirror and registry credentials
 
-**Severity:** Info   **Disposition:** DEFERRED (maintainer; `OPERATOR_TASKS.md` "Image registry credentials — record scope and rotation")
+**Severity:** Info   **Disposition:** DEFERRED (FU-0009; maintainer; `OPERATOR_TASKS.md` "Image registry credentials — record scope and rotation")
 **Where:** `docker-publish.yml` `mirror-private` job (`continue-on-error: true`); `QUAY_TOKEN`, `DOCKERHUB_TOKEN`
 **Issue:** the `mirror-private` job (a digest-preserving copy of the published, signed image, not a rebuild) fails without registry credentials; the quay.io and Docker Hub
 tokens are long-lived and not yet inventoried.
@@ -320,7 +320,7 @@ tokens are long-lived and not yet inventoried.
 
 ### F19 — The parked manifest does not set `automountServiceAccountToken: false`
 
-**Severity:** Info   **Disposition:** DEFERRED (gate: re-enabling dao-ui — `post-bootstrap/_retired/README.md` step 1; governance must be usable first)
+**Severity:** Info   **Disposition:** DEFERRED (FU-0096; gate: re-enabling dao-ui — `post-bootstrap/_retired/README.md` step 1; governance must be usable first)
 **Where:** `post-bootstrap/_retired/dao-ui/base/deployment.yaml`; overlay digest `sha256:574a519a…3605` (0.1.20)
 **Issue:** the parked pod spec sets `runAsNonRoot`, uid 65534, `RuntimeDefault` seccomp, read-only root,
 no privilege escalation, dropped capabilities, probes and limits, but not

@@ -7,6 +7,12 @@ Releases before 0.1.34 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.42] - 2026-12-10
+
+### Changed
+
+- CI runs the dependency gate as `npx --no-install mw-audit-gate` from `@meddleware/frontend-config`; the repository's own copy of the gate is gone (FU-0196).
+
 ## [0.1.41] - 2026-12-05
 
 ### Added
